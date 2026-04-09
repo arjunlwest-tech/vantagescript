@@ -1,0 +1,63 @@
+# VantageScript
+
+> AI-Powered Script Generator — Transform raw ideas into polished, structured scripts in seconds.
+
+## Features
+
+- **7 Script Formats**: TikTok/Reels, YouTube, Essay, Thesis, Keynote, Business Pitch, Meeting Script
+- **4 Tone Presets**: Funny, Serious, Inspirational, Sarcastic
+- **Formality Slider**: 1 (Street Slang) → 10 (Academic Journal)
+- **Length Control**: Under 60s, 3-5 Minutes, or custom word count
+- **Live Rich-Text Editor**: Edit generated scripts with formatting toolbar
+- **Metadata Sidebar**: Reading time, word count, tone analysis (engagement, clarity, persuasion, emotion)
+- **One-Click Export**: Copy, PDF, DOCX
+- **"Make it Punchier"**: Instant AI rewrite for higher engagement
+- **Fluid Animations**: Typing effect, micro-interactions, animated backgrounds
+
+## Deploy to Cloudflare Pages
+
+### Option 1: Direct Upload (Easiest)
+1. Go to [Cloudflare Dashboard](https://dash.cloudflare.com/) → **Workers & Pages** → **Create**
+2. Select **Pages** tab → **Upload assets**
+3. Name your project (e.g., `vantagescript`)
+4. Drag and drop the entire project folder
+5. Click **Deploy** — done! ✨
+
+### Option 2: Git Integration
+1. Push this repo to GitHub/GitLab
+2. Go to Cloudflare Dashboard → **Workers & Pages** → **Create**
+3. Select **Pages** tab → **Connect to Git**
+4. Select your repository
+5. Build settings:
+   - **Build command**: (leave empty — it's a static site)
+   - **Build output directory**: `/` or `.`
+6. Click **Deploy**
+
+### Option 3: Wrangler CLI
+```bash
+npm install -g wrangler
+wrangler login
+wrangler pages deploy . --project-name vantagescript
+```
+
+## Local Development
+
+Just open `index.html` in a browser, or serve it:
+
+```bash
+# With Python
+python -m http.server 3001
+
+# With Node.js
+npx serve .
+```
+
+## Tech Stack
+
+- Pure HTML/CSS/JS — no frameworks, no build step
+- Zero dependencies
+- Instant deploy to any static host
+
+## License
+
+MIT
